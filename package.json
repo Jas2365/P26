@@ -1,0 +1,17 @@
+{
+  "dependencies": {
+    "typescript": "^5.9.3"
+  },
+  "name": "p26",
+  "version": "1.0.0",
+  "description": "",
+  "main": "colors.js",
+  "devDependencies": {},
+  "scripts": {
+    "build" : "tsc",
+    "dev"   : "tsc --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
