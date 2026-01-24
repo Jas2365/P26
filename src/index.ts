@@ -35,7 +35,7 @@ const frame = () => {
     _btn3.draw()
     _btn4.draw()
     _btn5.draw()
-  
+   
     requestAnimationFrame(frame)
 }
 requestAnimationFrame(frame)
